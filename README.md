@@ -9,10 +9,10 @@
 This repository contains the official implementation of inference as well as the pre-trained weights for the Ophiuchus-Ab.
 
 ### Ophiuchus-Ab
-> ["Ophiuchus-Ab: A Versatile Generative Foundation Model for Advanced Antibody-Based Immunotherapy." Zhu et al.]()
+> ["Ophiuchus-Ab: A Versatile Generative Foundation Model for Advanced Antibody-Based Immunotherapy." Zhu et al.](https://www.biorxiv.org/content/10.64898/2026.02.02.703197v1.full.pdf)
 
 ## Updates 📢
-- ​**​[2026-02]​**​ We release [Ophiuchus-Ab]()!
+- ​**​[2026-02]​**​ We release [Ophiuchus-Ab](https://www.biorxiv.org/content/10.64898/2026.02.02.703197v1.full.pdf)!
 
 ## Table of Contents 📚
 
@@ -63,4 +63,16 @@ We express our sincere appreciation to the authors of these repositories:
 - [facebook/esm](https://github.com/facebookresearch/esm/) 
 - [bytedance/dplm](https://github.com/bytedance/dplm)
 - [VarunUllanat/mint](https://github.com/VarunUllanat/mint)
+
+# Citation
+```
+@article{zhu2026ophiuchus,
+  title={Ophiuchus-Ab: A Versatile Generative Foundation Model for Advanced Antibody-Based Immunotherapy},
+  author={Zhu, Yiheng and Ma, Jian and Yin, Mingze and Wu, Jialu and Tang, Lin and Zhang, Zhiyun and Li, Qiuyi and Feng, Shikun and Liu, Haiguang and Qin, Tao and others},
+  journal={bioRxiv},
+  pages={2026--02},
+  year={2026},
+  publisher={Cold Spring Harbor Laboratory}
+}
+```
 
